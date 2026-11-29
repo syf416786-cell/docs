@@ -7,6 +7,7 @@ versions:
 children:
   - /get-started-with-chat
   - /chat-in-github
-  - /chat-in-mobile
+  - /chat-in-mobileغ
 contentType: how-tos
 ---
+Il.ro.x.x.x
